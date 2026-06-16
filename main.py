@@ -1,6 +1,6 @@
 import flet as ft
 import random
-
+import flet.fastapi as flet_fastapi
 class JogoPurrinhaApp:
     def __init__(self):
         self.palitos_jogador = 3
@@ -189,4 +189,4 @@ def main(page: ft.Page):
 # Substitua a última linha por esta:
 # A forma correta de usar o ft.run() nas versões atuais:
 # O Render precisa do ft.app padrão para gerenciar a web
-ft.app(target=main)
+app = flet_fastapi.app(main)
